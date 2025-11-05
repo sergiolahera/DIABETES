@@ -1,0 +1,7 @@
+2025-11-05 01:41:54,956 - INFO - Entering DIABETES main().
+2025-11-05 01:41:54,956 - INFO - Dataset Path: data/raw/diabetes_dataset.csv
+2025-11-05 01:41:54,957 - INFO - Model Choice: LogisticRegression
+2025-11-05 01:41:54,957 - INFO - Execution Mode: 1
+2025-11-05 01:41:54,957 - INFO - Output Path: output/
+2025-11-05 01:41:54,957 - INFO - Working Directory: None
+2025-11-05 01:41:54,957 - INFO - Log Directory: None

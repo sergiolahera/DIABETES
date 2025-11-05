@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+
+*.egg-info
+
+misc.py
+misc1.py
+misc2.py
+misc3.py
+
+mainargs.py
+
+catboost_info/
+
+# Virtual environments
+.venv
